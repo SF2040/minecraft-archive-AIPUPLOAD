@@ -1,0 +1,10 @@
+{
+  "why_captured": "no build trigger recorded",
+  "trigger_line": null,
+  "coordinates": null,
+  "meteor_messages_during_visit": [
+    "[20:46:29] (List1)Possible build located near X120, Y40, Z-88 (Block{minecraft:birch_door})"
+  ],
+  "country": null,
+  "minecraft_version_reported": null
+}

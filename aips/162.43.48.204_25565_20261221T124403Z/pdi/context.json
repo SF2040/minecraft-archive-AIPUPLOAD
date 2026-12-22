@@ -1,0 +1,10 @@
+{
+  "why_captured": "no build trigger recorded",
+  "trigger_line": null,
+  "coordinates": null,
+  "meteor_messages_during_visit": [
+    "[20:42:43] (List1)Possible build located near X184, Y72, Z200 (Block{minecraft:spruce_sign})"
+  ],
+  "country": null,
+  "minecraft_version_reported": null
+}

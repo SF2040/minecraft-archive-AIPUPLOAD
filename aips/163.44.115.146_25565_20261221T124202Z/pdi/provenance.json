@@ -1,0 +1,61 @@
+{
+  "producer": "Auto-Archiver (Python/PyAutoGUI bot driving Minecraft)",
+  "tools": {
+    "minecraft": "1.21.4",
+    "fabric_loader": "0.20.1",
+    "mods": {
+      "fabricloader": "0.20.1",
+      "java": "21",
+      "minecraft": "1.21.4",
+      "baritone-meteor": "1.21.4-SNAPSHOT",
+      "cloth-config": "17.0.144",
+      "fabric-api": "0.119.4+1.21.4",
+      "fabric-language-kotlin": "1.14.4+kotlin.2.5.0",
+      "lithium": "0.15.3+mc1.21.4",
+      "meteor-client": "1.21.4-42",
+      "sodium": "0.6.13+mc1.21.4",
+      "streak-addon": "1.4.5",
+      "viafabricplus": "4.0.5-BACKPORT",
+      "worldtools": "1.2.8",
+      "immediatelyfast": "1.8.8+1.21.4"
+    }
+  },
+  "discovery_and_visit": null,
+  "capture": {
+    "worldtools_saved": true,
+    "saved": [
+      {
+        "dimension": "overworld",
+        "summary": "513 chunks, 267 entities and 1 player",
+        "chunks": 513,
+        "entities": 267,
+        "players": 1,
+        "containers": 0
+      }
+    ],
+    "capture_metadata_saved": true,
+    "worldtools_zip": {
+      "size_before": "4.7 MB",
+      "size_after": "3.2 MB",
+      "file": "163.44.115.146_25565-1797856922960.zip"
+    },
+    "errors": [],
+    "storage_error": false
+  },
+  "custody": [
+    {
+      "event": "captured",
+      "by": "Auto-Archiver",
+      "when_local": null
+    },
+    {
+      "event": "ingested_into_aip",
+      "by": "build_aip.py",
+      "when_utc": "2026-12-22T14:47:24.899063+00:00",
+      "source": "folder 163.44.115.146_25565"
+    }
+  ],
+  "notes": [
+    "no usable archival_log.txt entry (no_entry_in_archival_log); discovery details unavailable"
+  ]
+}

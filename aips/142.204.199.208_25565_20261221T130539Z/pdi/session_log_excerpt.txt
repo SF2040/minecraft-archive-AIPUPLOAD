@@ -1,0 +1,59 @@
+[21:03:57] [Render thread/INFO]: Connecting to 142.204.199.208, 25565
+[21:04:02] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[21:04:02] [Render thread/INFO]: Cleared hot cache
+[21:04:02] [Render thread/INFO]: Loaded 2 advancements
+[21:04:02] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[21:04:02] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384
+[21:04:02] [Render thread/INFO]: [STDOUT]: Cached world directory: <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384\cache
+[21:04:02] [Render thread/INFO]: [STDOUT]: Would save waypoints to <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384\waypoints
+[21:04:29] [Netty Client IO #1/INFO]: [System] [CHAT] [Meteor] (List2)Possible build located near X136, Y-27, Z-72 (Block{minecraft:mangrove_wood})
+[21:04:32] [ForkJoinPool.commonPool-worker-31/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384\cache
+[21:04:32] [pool-8-thread-65/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384\cache
+[21:04:32] [ForkJoinPool.commonPool-worker-29/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384\cache
+[21:04:32] [ForkJoinPool.commonPool-worker-28/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\142.204.199.208_25565\minecraft\overworld_384\cache
+[21:04:32] [ForkJoinPool.commonPool-worker-31/INFO]: [STDOUT]: Saved region successfully
+[21:04:32] [pool-8-thread-65/INFO]: [STDOUT]: Saved region successfully
+[21:04:32] [ForkJoinPool.commonPool-worker-29/INFO]: [STDOUT]: Saved region successfully
+[21:04:32] [ForkJoinPool.commonPool-worker-28/INFO]: [STDOUT]: Saved region successfully
+[21:04:32] [pool-8-thread-65/INFO]: [STDOUT]: World save took 22ms
+[21:04:32] [Render thread/INFO]: [CHAT] [Baritone] > goto 136 -27 -72
+[21:04:32] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=136,y=-27,z=-72}
+[21:04:32] [pool-8-thread-66/INFO]: [STDOUT]: 269195 movements considered
+[21:04:32] [pool-8-thread-66/INFO]: [STDOUT]: Open set size: 486
+[21:04:32] [pool-8-thread-66/INFO]: [STDOUT]: PathNode map size: 12663
+[21:04:32] [pool-8-thread-66/INFO]: [STDOUT]: 556409 nodes per second
+[21:04:32] [pool-8-thread-66/INFO]: [STDOUT]: Path goes for 143.71499573809268 blocks
+[21:04:33] [Render thread/INFO]: Cleared hot cache
+[21:04:33] [Render thread/INFO]: [System] [CHAT] [WorldTools] Started capturing 142.204.199.208_25565...
+[21:04:33] [DefaultDispatcher-worker-3/INFO]: Started caching
+[21:04:33] [DefaultDispatcher-worker-1/INFO]: Saved 6 stats.
+[21:04:54] [pool-8-thread-66/INFO]: [STDOUT]: 1479003 movements considered
+[21:04:54] [pool-8-thread-66/INFO]: [STDOUT]: Open set size: 1118
+[21:04:54] [pool-8-thread-66/INFO]: [STDOUT]: PathNode map size: 67503
+[21:04:54] [pool-8-thread-66/INFO]: [STDOUT]: 379847 nodes per second
+[21:04:54] [pool-8-thread-66/INFO]: [STDOUT]: Path goes for 14.142135623730951 blocks
+[21:04:57] [Render thread/INFO]: Loaded 12 advancements
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: 1652006 movements considered
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: Open set size: 1019
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: PathNode map size: 75338
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: 391124 nodes per second
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: Warning: cost coefficient is greater than three! Probably means that
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: the path I found is pretty terrible (like sneak-bridging for dozens of blocks)
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: But I'm going to do it anyway, because yolo
+[21:04:57] [pool-8-thread-66/INFO]: [STDOUT]: Path goes for 49.040799340956916 blocks
+[21:05:00] [Render thread/WARN]: Unable to play empty soundEvent: minecraft:entity.cod.ambient
+[21:05:03] [pool-8-thread-47/INFO]: [STDOUT]: World save took 0ms
+[21:05:10] [pool-8-thread-33/INFO]: [STDOUT]: World save took 0ms
+[21:05:22] [pool-8-thread-22/INFO]: [STDOUT]: World save took 0ms
+[21:05:24] [pool-8-thread-11/INFO]: [STDOUT]: World save took 0ms
+[21:05:37] [Render thread/INFO]: Saving
+[21:05:37] [Render thread/INFO]: Saved in 32 milliseconds.
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Saved level data.
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Saved favicon.
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Saved capture metadata.
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Zipping <redacted>\saves\142.204.199.208_25565\. to <redacted>\saves\142.204.199.208_25565-1797858339053.zip
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Finished zipping <redacted>\saves\142.204.199.208_25565\. with size 6.4 MB to <redacted>\saves\142.204.199.208_25565-1797858339053.zip with size 4.3 MB
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Canceled caching flow
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Cleared hot cache
+[21:05:39] [DefaultDispatcher-worker-1/INFO]: Finished caching
+[21:05:39] [Render thread/INFO]: [System] [CHAT] [WorldTools] Saved 838 chunks, 592 entities, 1 player and 4 containers in dimension overworld to saves directory 142.204.199.208_25565 (click to open)

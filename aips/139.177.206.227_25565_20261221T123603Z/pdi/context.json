@@ -1,0 +1,10 @@
+{
+  "why_captured": "no build trigger recorded",
+  "trigger_line": null,
+  "coordinates": null,
+  "meteor_messages_during_visit": [
+    "[20:34:49] (List2)Possible build located near X72, Y14, Z168 (Block{minecraft:mangrove_wood})"
+  ],
+  "country": null,
+  "minecraft_version_reported": null
+}
