@@ -1,0 +1,10 @@
+{
+  "why_captured": "no build trigger recorded",
+  "trigger_line": null,
+  "coordinates": null,
+  "meteor_messages_during_visit": [
+    "[20:28:48] (List1)Possible build located near X-8, Y89, Z40 (Block{minecraft:jungle_wall_sign})"
+  ],
+  "country": null,
+  "minecraft_version_reported": null
+}
