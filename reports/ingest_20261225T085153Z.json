@@ -1,0 +1,742 @@
+{
+  "run_utc": "2026-12-25T08:51:53.785402+00:00",
+  "saves": "saves",
+  "log_files": [
+    "2026-12-18-1.log.gz",
+    "2026-12-18-2.log.gz",
+    "2026-12-18-3.log.gz",
+    "2026-12-18-4.log.gz",
+    "2026-12-18-5.log.gz",
+    "2026-12-18-6.log.gz",
+    "2026-12-21-1.log.gz",
+    "2026-12-21-2.log.gz",
+    "latest.log"
+  ],
+  "archival_log_visits": 72,
+  "skipped_not_server_worlds": 2,
+  "worlds": [
+    {
+      "world": "136.61.117.15_25565",
+      "source": "folder 136.61.117.15_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2939396 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 136.61.117.15_25565_20261221T201109",
+      "aip_id": "136.61.117.15_25565_20261221T201109",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "139.177.206.227_25565",
+      "source": "folder 139.177.206.227_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "4642164 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 139.177.206.227_25565_20261221T203458",
+      "aip_id": "139.177.206.227_25565_20261221T203458",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "142.204.199.208_25565",
+      "source": "folder 142.204.199.208_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "4275478 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 142.204.199.208_25565_20261221T210433",
+      "aip_id": "142.204.199.208_25565_20261221T210433",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "160.251.209.22_25565",
+      "source": "folder 160.251.209.22_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2894990 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 160.251.209.22_25565_20261221T204656",
+      "aip_id": "160.251.209.22_25565_20261221T204656",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "162.43.39.136_25565",
+      "source": "folder 162.43.39.136_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "3424820 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 162.43.39.136_25565_20261221T202904",
+      "aip_id": "162.43.39.136_25565_20261221T202904",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "162.43.48.204_25565",
+      "source": "folder 162.43.48.204_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2850085 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 162.43.48.204_25565_20261221T204258",
+      "aip_id": "162.43.48.204_25565_20261221T204258",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "163.44.115.146_25565",
+      "source": "folder 163.44.115.146_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "3208272 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 163.44.115.146_25565_20261221T204057",
+      "aip_id": "163.44.115.146_25565_20261221T204057",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "163.44.116.210_25565",
+      "source": "folder 163.44.116.210_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "6066124 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 163.44.116.210_25565_20261221T195959",
+      "aip_id": "163.44.116.210_25565_20261221T195959",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "163.44.119.155_25565",
+      "source": "folder 163.44.119.155_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2597158 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 163.44.119.155_25565_20261221T200711",
+      "aip_id": "163.44.119.155_25565_20261221T200711",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "163.44.97.54_25565",
+      "source": "folder 163.44.97.54_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "3431298 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 163.44.97.54_25565_20261221T202702",
+      "aip_id": "163.44.97.54_25565_20261221T202702",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "50.20.202.25_25565",
+      "source": "folder 50.20.202.25_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "3625295 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 50.20.202.25_25565_20261221T201912",
+      "aip_id": "50.20.202.25_25565_20261221T201912",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "63.135.72.216_25565",
+      "source": "folder 63.135.72.216_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "4441500 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 63.135.72.216_25565_20261221T200201",
+      "aip_id": "63.135.72.216_25565_20261221T200201",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "77.68.81.46_25565",
+      "source": "folder 77.68.81.46_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "3170738 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 77.68.81.46_25565_20261221T200510",
+      "aip_id": "77.68.81.46_25565_20261221T200510",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "80.158.79.233_25565",
+      "source": "folder 80.158.79.233_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "4308973 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 80.158.79.233_25565_20261221T203659",
+      "aip_id": "80.158.79.233_25565_20261221T203659",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    },
+    {
+      "world": "85.9.222.97_25565",
+      "source": "folder 85.9.222.97_25565",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "6023939 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "worldtools_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_storage_errors_in_log",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_time",
+      "outcome": "ingested as 85.9.222.97_25565_20261221T201710",
+      "aip_id": "85.9.222.97_25565_20261221T201710",
+      "notes": [
+        "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+      ]
+    }
+  ],
+  "summary": {
+    "complete": 15
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[20:34:49] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List2)Possible build located near X72, Y14, Z168 (Block{minecraft:mangrove_wood})",
+  "coordinates": {
+    "x": 72,
+    "y": 14,
+    "z": 168
+  },
+  "meteor_messages_during_visit": [
+    "[20:34:49] (List2)Possible build located near X72, Y14, Z168 (Block{minecraft:mangrove_wood})"
+  ],
+  "country": "US",
+  "minecraft_version_reported": "1.21.4"
+}

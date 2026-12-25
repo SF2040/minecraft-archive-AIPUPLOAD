@@ -1,0 +1,14 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[20:42:43] [Netty Client IO #7/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X184, Y72, Z200 (Block{minecraft:spruce_sign})",
+  "coordinates": {
+    "x": 184,
+    "y": 72,
+    "z": 200
+  },
+  "meteor_messages_during_visit": [
+    "[20:42:43] (List1)Possible build located near X184, Y72, Z200 (Block{minecraft:spruce_sign})"
+  ],
+  "country": "JP",
+  "minecraft_version_reported": "1.21.4"
+}
