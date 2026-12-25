@@ -1,0 +1,21 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[20:17:07] [Netty Client IO #2/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-424, Y84, Z8 (Block{minecraft:spruce_sapling})",
+  "coordinates": {
+    "x": -424,
+    "y": 84,
+    "z": 8
+  },
+  "meteor_messages_during_visit": [
+    "[20:17:07] (List1)Possible build located near X-424, Y84, Z8 (Block{minecraft:spruce_sapling})",
+    "[20:17:09] (List1)Possible build located near X-408, Y87, Z8 (Block{minecraft:spruce_sapling})",
+    "[20:17:10] (List1)Possible build located near X-424, Y88, Z24 (Block{minecraft:spruce_sapling})",
+    "[20:17:11] (List1)Possible build located near X-392, Y88, Z8 (Block{minecraft:spruce_sapling})",
+    "[20:17:12] (List1)Possible build located near X-408, Y87, Z40 (Block{minecraft:spruce_sign})",
+    "[20:17:13] (List1)Possible build located near X-360, Y98, Z8 (Block{minecraft:spruce_sapling})",
+    "[20:17:29] (Open Portal)Possible build located near X-424, Y97, Z88",
+    "[20:17:37] (Open Portal)Possible build located near X-424, Y97, Z104"
+  ],
+  "country": "FI",
+  "minecraft_version_reported": "1.21.4"
+}

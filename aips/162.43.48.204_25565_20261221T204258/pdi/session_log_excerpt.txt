@@ -1,0 +1,43 @@
+[20:42:28] [Render thread/INFO]: Connecting to 162.43.48.204, 25565
+[20:42:42] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[20:42:42] [Render thread/INFO]: Cleared hot cache
+[20:42:42] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[20:42:42] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\162.43.48.204_25565\minecraft\overworld_384
+[20:42:42] [Render thread/INFO]: [STDOUT]: Cached world directory: <redacted>\baritone\162.43.48.204_25565\minecraft\overworld_384\cache
+[20:42:42] [Render thread/INFO]: [STDOUT]: Would save waypoints to <redacted>\baritone\162.43.48.204_25565\minecraft\overworld_384\waypoints
+[20:42:42] [Render thread/INFO]: Loaded 2 advancements
+[20:42:43] [Netty Client IO #7/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X184, Y72, Z200 (Block{minecraft:spruce_sign})
+[20:42:57] [Render thread/INFO]: [CHAT] [Baritone] > goto 184 72 200
+[20:42:57] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=184,y=72,z=200}
+[20:42:58] [Render thread/INFO]: Cleared hot cache
+[20:42:58] [Render thread/INFO]: [System] [CHAT] [WorldTools] Started capturing 162.43.48.204_25565...
+[20:42:58] [DefaultDispatcher-worker-3/INFO]: Started caching
+[20:42:58] [DefaultDispatcher-worker-3/INFO]: Saved 6 stats.
+[20:43:12] [ForkJoinPool.commonPool-worker-21/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\162.43.48.204_25565\minecraft\overworld_384\cache
+[20:43:12] [pool-8-thread-57/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\162.43.48.204_25565\minecraft\overworld_384\cache
+[20:43:12] [pool-8-thread-57/INFO]: [STDOUT]: Saved region successfully
+[20:43:12] [ForkJoinPool.commonPool-worker-21/INFO]: [STDOUT]: Saved region successfully
+[20:43:12] [pool-8-thread-57/INFO]: [STDOUT]: World save took 118ms
+[20:43:15] [pool-8-thread-44/INFO]: [STDOUT]: World save took 0ms
+[20:43:24] [pool-8-thread-30/INFO]: [STDOUT]: World save took 0ms
+[20:43:46] [pool-8-thread-2/INFO]: [STDOUT]: World save took 0ms
+[20:44:02] [Render thread/INFO]: Saving
+[20:44:02] [Render thread/INFO]: Saved in 33 milliseconds.
+[20:44:03] [DefaultDispatcher-worker-3/INFO]: Saved level data.
+[20:44:03] [DefaultDispatcher-worker-3/INFO]: Saved favicon.
+[20:44:03] [DefaultDispatcher-worker-3/INFO]: Saved capture metadata.
+[20:44:03] [DefaultDispatcher-worker-3/INFO]: Zipping <redacted>\saves\162.43.48.204_25565\. to <redacted>\saves\162.43.48.204_25565-1797857043861.zip
+[20:44:04] [DefaultDispatcher-worker-3/INFO]: Finished zipping <redacted>\saves\162.43.48.204_25565\. with size 4.3 MB to <redacted>\saves\162.43.48.204_25565-1797857043861.zip with size 2.9 MB
+[20:44:04] [DefaultDispatcher-worker-3/INFO]: Canceled caching flow
+[20:44:04] [DefaultDispatcher-worker-3/INFO]: Cleared hot cache
+[20:44:04] [DefaultDispatcher-worker-3/INFO]: Finished caching
+[20:44:04] [Render thread/INFO]: [System] [CHAT] [WorldTools] Saved 557 chunks, 319 entities and 1 player in dimension overworld to saves directory 162.43.48.204_25565 (click to open)
+[20:45:03] [pool-8-thread-47/INFO]: [STDOUT]: World save took 0ms
+[20:45:03] [pool-8-thread-47/INFO]: [STDOUT]: mc.world unloaded unnoticed! Unloading Baritone cache now.
+[20:45:03] [pool-8-thread-59/INFO]: [STDOUT]: Started saving the world in a new thread
+[20:45:03] [pool-8-thread-59/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\162.43.48.204_25565\minecraft\overworld_384\cache
+[20:45:04] [pool-8-thread-59/INFO]: [STDOUT]: Saved region successfully
+[20:45:04] [pool-8-thread-59/INFO]: [STDOUT]: World save took 104ms
+[20:45:10] [pool-8-thread-33/INFO]: [STDOUT]: World save took 1ms
+[20:45:22] [pool-8-thread-22/INFO]: [STDOUT]: World save took 0ms
+[20:45:24] [pool-8-thread-11/INFO]: [STDOUT]: World save took 0ms

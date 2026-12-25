@@ -1,0 +1,125 @@
+[20:06:41] [Render thread/INFO]: Connecting to 163.44.119.155, 25565
+[20:06:45] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[20:06:45] [pool-8-thread-13/INFO]: [STDOUT]: Started saving the world in a new thread
+[20:06:45] [pool-8-thread-13/INFO]: [STDOUT]: World save took 0ms
+[20:06:45] [pool-8-thread-13/INFO]: [STDOUT]: Retrying to load Baritone cache
+[20:06:45] [Render thread/INFO]: Cleared hot cache
+[20:06:45] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[20:06:45] [pool-8-thread-13/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384
+[20:06:45] [pool-8-thread-13/INFO]: [STDOUT]: Cached world directory: <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[20:06:45] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384
+[20:06:45] [pool-8-thread-13/INFO]: [STDOUT]: Would save waypoints to <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\waypoints
+[20:06:45] [Render thread/INFO]: Loaded 2 advancements
+[20:06:46] [Netty Client IO #5/INFO]: [System] [CHAT] [Meteor] (List2)Possible build located near X8, Y72, Z24 (Block{minecraft:spruce_wall_sign})
+[20:07:02] [Render thread/INFO]: [System] [CHAT] [Meteor] Illegal Boat located near X130.38785619061846, Y62.52326431274413, Z36.515631452371835
+[20:07:10] [Render thread/INFO]: [CHAT] [Baritone] > goto 8 72 24
+[20:07:10] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=8,y=72,z=24}
+[20:07:10] [pool-8-thread-13/INFO]: [STDOUT]: 1953426 movements considered
+[20:07:10] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1346
+[20:07:10] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 90142
+[20:07:10] [pool-8-thread-13/INFO]: [STDOUT]: 290189 nodes per second
+[20:07:10] [pool-8-thread-13/INFO]: [STDOUT]: Path goes for 29.34280150224242 blocks
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 1677294 movements considered
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1266
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 77510
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 357962 nodes per second
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 1677294 movements considered
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1266
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 77510
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 346572 nodes per second
+[20:07:11] [Render thread/INFO]: Cleared hot cache
+[20:07:11] [Render thread/INFO]: [System] [CHAT] [WorldTools] Started capturing 163.44.119.155_25565...
+[20:07:11] [DefaultDispatcher-worker-1/INFO]: Started caching
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 1934262 movements considered
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1312
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 89237
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 326866 nodes per second
+[20:07:11] [DefaultDispatcher-worker-1/INFO]: Saved 5 stats.
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 2034380 movements considered
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1434
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93911
+[20:07:11] [pool-8-thread-13/INFO]: [STDOUT]: 333859 nodes per second
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: 301296 nodes per second
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: 354398 nodes per second
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:12] [pool-8-thread-13/INFO]: [STDOUT]: 337583 nodes per second
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 374485 nodes per second
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 379090 nodes per second
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 358519 nodes per second
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:13] [pool-8-thread-13/INFO]: [STDOUT]: 364165 nodes per second
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: 345141 nodes per second
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: 369992 nodes per second
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: 2034798 movements considered
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1453
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 93949
+[20:07:14] [pool-8-thread-13/INFO]: [STDOUT]: 310395 nodes per second
+[20:07:15] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[20:07:15] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[20:07:15] [pool-8-thread-15/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[20:07:15] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saved region successfully
+[20:07:15] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[20:07:15] [pool-8-thread-15/INFO]: [STDOUT]: Saved region successfully
+[20:07:15] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Saved region successfully
+[20:07:15] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saved region successfully
+[20:07:15] [pool-8-thread-15/INFO]: [STDOUT]: World save took 71ms
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: 2240850 movements considered
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1331
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 103193
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: 232036 nodes per second
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: 2394528 movements considered
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1356
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 110205
+[20:07:15] [pool-8-thread-13/INFO]: [STDOUT]: 308359 nodes per second
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: 2413321 movements considered
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1432
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 111134
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: 295698 nodes per second
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: 2413330 movements considered
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1434
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 111136
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: 327474 nodes per second
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: 2413330 movements considered
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1434
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 111136
+[20:07:16] [pool-8-thread-13/INFO]: [STDOUT]: 341756 nodes per second
+[20:07:17] [pool-8-thread-13/INFO]: [STDOUT]: 2413330 movements considered
+[20:07:17] [pool-8-thread-13/INFO]: [STDOUT]: Open set size: 1434
+[20:07:17] [pool-8-thread-13/INFO]: [STDOUT]: PathNode map size: 111136
+[20:07:17] [pool-8-thread-13/INFO]: [STDOUT]: 290992 nodes per second
+[20:08:15] [Render thread/INFO]: Saving
+[20:08:15] [Render thread/INFO]: Saved in 43 milliseconds.
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Saved level data.
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Saved favicon.
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Saved capture metadata.
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Zipping <redacted>\saves\163.44.119.155_25565\. to <redacted>\saves\163.44.119.155_25565-1797854896790.zip
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Finished zipping <redacted>\saves\163.44.119.155_25565\. with size 4.3 MB to <redacted>\saves\163.44.119.155_25565-1797854896790.zip with size 2.6 MB
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Canceled caching flow
+[20:08:16] [Render thread/INFO]: [System] [CHAT] [WorldTools] Saved 556 chunks, 332 entities, 1 player and 4 containers in dimension overworld to saves directory 163.44.119.155_25565 (click to open)
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Cleared hot cache
+[20:08:16] [DefaultDispatcher-worker-1/INFO]: Finished caching

@@ -1,0 +1,45 @@
+{
+  "algorithm": "sha256",
+  "content_file": "content/136.61.117.15_25565.zip",
+  "sha256": "023ac12da8a6d40a6c3c0445e7cf615c540a88a798c6e846ac1af206259a3298",
+  "size_bytes": 2939396,
+  "file_count": 7,
+  "content_digest": "9219283283955725139498e0dfae1b24f285021be13f5c405de4b28b35dc0c1b",
+  "inventory": [
+    {
+      "path": "WorldTools/Capture Metadata.md",
+      "size": 363,
+      "sha256": "b03788ffe4e6409b75290ef7308ec9d75f9ffbdb36177c71e3be46ac6df85a0d"
+    },
+    {
+      "path": "entities/r.0.-1.mca",
+      "size": 454656,
+      "sha256": "1980b7b2c83058b7a6cf58fd1df8237ace583158dd429912b819b769c05e2801"
+    },
+    {
+      "path": "entities/r.1.-1.mca",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "level.dat",
+      "size": 1262,
+      "sha256": "421a607949133f9593d32ab3fe5f94188ee2996685cf8f984869d142f3542498"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "size": 3596288,
+      "sha256": "9396911f5b2fdf8c9d0f79e429bd9803535b13c9c44820ca18b71f9744d018f2"
+    },
+    {
+      "path": "region/r.1.-1.mca",
+      "size": 249856,
+      "sha256": "dcfc02370bcdd56ad05b8fb4defa789d3d3ef8dae757b1bc3808f258de316a3f"
+    },
+    {
+      "path": "session.lock",
+      "size": 3,
+      "sha256": "51643361c79ecaef25a8de802de24f570ba25d9c2df1d22d94fade11b4f466cc"
+    }
+  ]
+}

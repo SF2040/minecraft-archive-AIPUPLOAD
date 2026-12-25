@@ -1,0 +1,14 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[20:18:56] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (Open Portal)Possible build located near X56, Y68, Z24",
+  "coordinates": {
+    "x": 56,
+    "y": 68,
+    "z": 24
+  },
+  "meteor_messages_during_visit": [
+    "[20:18:56] (Open Portal)Possible build located near X56, Y68, Z24"
+  ],
+  "country": "US",
+  "minecraft_version_reported": "1.21.4"
+}

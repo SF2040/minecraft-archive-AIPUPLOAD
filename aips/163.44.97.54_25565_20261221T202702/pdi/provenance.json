@@ -1,0 +1,76 @@
+{
+  "producer": "Auto-Archiver (Python/PyAutoGUI bot driving Minecraft)",
+  "tools": {
+    "minecraft": "1.21.4",
+    "fabric_loader": "0.20.1",
+    "mods": {
+      "fabricloader": "0.20.1",
+      "java": "21",
+      "minecraft": "1.21.4",
+      "baritone-meteor": "1.21.4-SNAPSHOT",
+      "cloth-config": "17.0.144",
+      "fabric-api": "0.119.4+1.21.4",
+      "fabric-language-kotlin": "1.14.4+kotlin.2.5.0",
+      "lithium": "0.15.3+mc1.21.4",
+      "meteor-client": "1.21.4-42",
+      "sodium": "0.6.13+mc1.21.4",
+      "streak-addon": "1.4.5",
+      "viafabricplus": "4.0.5-BACKPORT",
+      "worldtools": "1.2.8",
+      "immediatelyfast": "1.8.8+1.21.4"
+    }
+  },
+  "discovery_and_visit": {
+    "processing_started": "2026-12-21 20:26:21",
+    "version": "1.21.4",
+    "country": "JP",
+    "connected": true,
+    "build_detected_line": "[20:26:36] [Netty Client IO #7/INFO]: [System] [CHAT] [Meteor] (Open Portal)Possible build located near X-40, Y63, Z-40",
+    "coordinates": {
+      "x": -40,
+      "y": 63,
+      "z": -40
+    },
+    "goto_command": "#goto -40 63 -40",
+    "download_triggered": true,
+    "python_log_download_timeout": true,
+    "disconnected_at": "2026-12-21 20:28:04"
+  },
+  "capture": {
+    "worldtools_saved": true,
+    "saved": [
+      {
+        "dimension": "overworld",
+        "summary": "575 chunks, 244 entities and 1 player",
+        "chunks": 575,
+        "entities": 244,
+        "players": 1,
+        "containers": 0
+      }
+    ],
+    "capture_metadata_saved": true,
+    "worldtools_zip": {
+      "size_before": "5.0 MB",
+      "size_after": "3.4 MB",
+      "file": "163.44.97.54_25565-1797856087888.zip"
+    },
+    "errors": [],
+    "storage_error": false
+  },
+  "custody": [
+    {
+      "event": "captured",
+      "by": "Auto-Archiver",
+      "when_local": "2026-12-21T20:27:02"
+    },
+    {
+      "event": "ingested_into_aip",
+      "by": "build_aip.py",
+      "when_utc": "2026-12-25T08:51:53.785402+00:00",
+      "source": "folder 163.44.97.54_25565"
+    }
+  ],
+  "notes": [
+    "archival_log.txt printed 'Download timeout'; that message is only the script's wait limit - worldtools_saved below is the authoritative result"
+  ]
+}

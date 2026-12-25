@@ -1,0 +1,585 @@
+[20:36:29] [Render thread/INFO]: Connecting to 80.158.79.233, 25565
+[20:36:36] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[20:36:36] [pool-8-thread-45/INFO]: [STDOUT]: Started saving the world in a new thread
+[20:36:36] [pool-8-thread-45/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\139.177.206.227_25565\minecraft\overworld_384\cache
+[20:36:36] [ForkJoinPool.commonPool-worker-21/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\139.177.206.227_25565\minecraft\overworld_384\cache
+[20:36:36] [ForkJoinPool.commonPool-worker-20/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\139.177.206.227_25565\minecraft\overworld_384\cache
+[20:36:36] [Render thread/INFO]: Cleared hot cache
+[20:36:36] [ForkJoinPool.commonPool-worker-24/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\139.177.206.227_25565\minecraft\overworld_384\cache
+[20:36:36] [ForkJoinPool.commonPool-worker-20/INFO]: [STDOUT]: Saved region successfully
+[20:36:36] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[20:36:36] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384
+[20:36:36] [Render thread/INFO]: [STDOUT]: Cached world directory: <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384\cache
+[20:36:36] [Render thread/INFO]: [STDOUT]: Would save waypoints to <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384\waypoints
+[20:36:36] [ForkJoinPool.commonPool-worker-24/INFO]: [STDOUT]: Saved region successfully
+[20:36:36] [ForkJoinPool.commonPool-worker-21/INFO]: [STDOUT]: Saved region successfully
+[20:36:36] [pool-8-thread-45/INFO]: [STDOUT]: Saved region successfully
+[20:36:36] [pool-8-thread-45/INFO]: [STDOUT]: World save took 63ms
+[20:36:37] [Render thread/WARN]: Received passengers for unknown entity
+[20:36:37] [Render thread/WARN]: Received passengers for unknown entity
+[20:36:37] [Render thread/INFO]: Loaded 2 advancements
+[20:36:37] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y117, Z24 (Block{minecraft:observer})
+[20:36:38] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y111, Z24 (Block{minecraft:bamboo_planks})
+[20:36:38] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (Bubble Column)Possible build located near X-8, Y90, Z40
+[20:36:40] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y103, Z40 (Block{minecraft:bamboo_block})
+[20:36:41] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-56, Y140, Z24 (Block{minecraft:observer})
+[20:36:41] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y155, Z40 (Block{minecraft:bamboo_block})
+[20:36:42] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y109, Z56 (Block{minecraft:powered_rail})
+[20:36:43] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y109, Z56 (Block{minecraft:powered_rail})
+[20:36:43] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y118, Z56 (Block{minecraft:birch_sign})
+[20:36:44] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-56, Y116, Z40 (Block{minecraft:bamboo_block})
+[20:36:44] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-72, Y140, Z24 (Block{minecraft:observer})
+[20:36:44] [Render thread/WARN]: Received passengers for unknown entity
+[20:36:45] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-72, Y144, Z-40 (Block{minecraft:bamboo_block})
+[20:36:45] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y118, Z56 (Block{minecraft:observer})
+[20:36:46] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] Written Sign located near X-53, Y117, Z59
+[20:36:46] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y109, Z72 (Block{minecraft:bamboo_block})
+[20:36:46] [Render thread/WARN]: Received passengers for unknown entity
+[20:36:46] [Render thread/WARN]: Received passengers for unknown entity
+[20:36:47] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y109, Z72 (Block{minecraft:bamboo_block})
+[20:36:47] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y118, Z72 (Block{minecraft:bamboo_block})
+[20:36:48] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y134, Z72 (Block{minecraft:bamboo_block})
+[20:36:48] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-40, Y189, Z72 (Block{minecraft:bamboo_block})
+[20:36:49] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (Bubble Column)Possible build located near X-72, Y117, Z56
+[20:36:50] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-88, Y154, Z-56 (Block{minecraft:bamboo_block})
+[20:36:50] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-56, Y206, Z72 (Block{minecraft:bamboo_block})
+[20:36:50] [Render thread/WARN]: Received passengers for unknown entity
+[20:36:51] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y121, Z8 (Block{minecraft:bamboo_block})
+[20:36:51] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y3, Z88 (Block{minecraft:bamboo_planks})
+[20:36:52] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List5)Possible build located near X-104, Y133, Z-24 (Block{minecraft:quartz_block})
+[20:36:52] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y132, Z24 (Block{minecraft:bamboo_block})
+[20:36:52] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y175, Z-40 (Block{minecraft:bamboo_block})
+[20:36:53] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-88, Y134, Z56 (Block{minecraft:observer})
+[20:36:54] [Render thread/INFO]: [System] [CHAT] [Meteor] Illegal Boat located near X-36.77724108593632, Y115.0, Z85.3125
+[20:36:54] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y132, Z40 (Block{minecraft:bamboo_block})
+[20:36:54] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y157, Z-56 (Block{minecraft:bamboo_block})
+[20:36:55] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y-57, Z104 (Block{minecraft:powered_rail})
+[20:36:56] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List5)Possible build located near X-120, Y133, Z-24 (Block{minecraft:quartz_block})
+[20:36:56] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y192, Z56 (Block{minecraft:bamboo_block})
+[20:36:58] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List5)Possible build located near X-120, Y133, Z-40 (Block{minecraft:quartz_block})
+[20:36:58] [Render thread/INFO]: [CHAT] [Baritone] > goto -8 117 24
+[20:36:58] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=-8,y=117,z=24}
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: 453200 movements considered
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 601
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 21197
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: 824199 nodes per second
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: Path goes for 25.495097567963924 blocks
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: 346699 movements considered
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 506
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 16266
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: 716545 nodes per second
+[20:36:58] [pool-8-thread-45/INFO]: [STDOUT]: Path goes for 5.196152422706632 blocks
+[20:36:58] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-120, Y145, Z-56 (Block{minecraft:bamboo_block})
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 466645 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 578639 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 535777 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 556384 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 602749 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 628956 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 688857 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 761368 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 657545 nodes per second
+[20:36:59] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y132, Z72 (Block{minecraft:stripped_cherry_log})
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 535777 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 318143 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 488
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 14950
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 578639 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 454473 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 1015882 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 750869 nodes per second
+[20:36:59] [Render thread/INFO]: Cleared hot cache
+[20:36:59] [Render thread/INFO]: [System] [CHAT] [WorldTools] Started capturing 80.158.79.233_25565...
+[20:36:59] [DefaultDispatcher-worker-3/INFO]: Started caching
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 690799 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 750869 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 690799 nodes per second
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:36:59] [pool-8-thread-45/INFO]: [STDOUT]: 639629 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 639629 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 616785 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 493428 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 908947 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 479722 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 639629 nodes per second
+[20:37:00] [DefaultDispatcher-worker-3/INFO]: Saved 6 stats.
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 595517 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 479722 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 664230 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 523333 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 690799 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 719583 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 690799 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 493428 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 1015882 nodes per second
+[20:37:00] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y-57, Z120 (Block{minecraft:powered_rail})
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 493428 nodes per second
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:00] [pool-8-thread-45/INFO]: [STDOUT]: 401627 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 639629 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 379825 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 573
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 17834
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 616785 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429095 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 500256 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 382549 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 609687 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 406458 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 722592 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 390199 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 541944 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 609687 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 650333 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 975500 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 672758 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 429096 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 559
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20058
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 722592 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 441743 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 567
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20640
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 647870 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 441743 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 567
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 20640
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 669466 nodes per second
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:01] [pool-8-thread-45/INFO]: [STDOUT]: 683055 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 702571 nodes per second
+[20:37:02] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-104, Y226, Z88 (Block{minecraft:bamboo_block})
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 647105 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 647105 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 878214 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 683055 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 878214 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 664594 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 683055 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540863 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 647105 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540869 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 664594 nodes per second
+[20:37:02] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-120, Y136, Z72 (Block{minecraft:pink_stained_glass})
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540869 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 723235 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540869 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 523191 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540869 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 702571 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540869 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 702571 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 540869 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 698
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 25274
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 463962 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 646619 nodes per second
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:02] [pool-8-thread-45/INFO]: [STDOUT]: 631581 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 646619 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 696358 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 696358 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 678950 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 502925 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 733999 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 577829 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 696358 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 662390 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 696358 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 597326 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 667
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 27809
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 696358 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 610249 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 660595 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 630568 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 486754 nodes per second
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:03] [pool-8-thread-45/INFO]: [STDOUT]: 645232 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 676707 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 513796 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 792714 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 730131 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 610263 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 665
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28393
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 660595 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 613450 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 664
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 28536
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 680219 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 726276 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 765
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 33759
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 634961 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 726276 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 765
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 33759
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 579263 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 726276 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 765
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 33759
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 458583 nodes per second
+[20:37:04] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y-57, Z152 (Block{minecraft:powered_rail})
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 726276 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 765
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 33759
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 622981 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 726276 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 765
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 33759
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 702510 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 726276 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 765
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 33759
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 687874 nodes per second
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 773931 movements considered
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 774
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 35935
+[20:37:04] [pool-8-thread-45/INFO]: [STDOUT]: 567500 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 773931 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 774
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 35935
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 689901 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 773931 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 774
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 35935
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 676634 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 773946 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 774
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 35935
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 663867 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 829096 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 802
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 38470
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 739058 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 832185 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 805
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 38612
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 630516 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 652349 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 662870 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 622696 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 652349 nodes per second
+[20:37:05] [pool-8-thread-36/INFO]: [STDOUT]: World save took 0ms
+[20:37:05] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y-57, Z168 (Block{minecraft:powered_rail})
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 540763 nodes per second
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:05] [pool-8-thread-45/INFO]: [STDOUT]: 673737 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 904041 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 789
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 41862
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 821959 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 948934 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 794
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 43908
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 684746 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 948934 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 794
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 43908
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 663676 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 948934 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 794
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 43908
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 643865 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 986878 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 824
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 45662
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 669596 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 986878 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 824
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 45662
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 640899 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 1059790 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 804
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 48959
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 617692 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 1059790 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 804
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 48959
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 669166 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 1081867 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 799
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 49957
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 482186 nodes per second
+[20:37:06] [ForkJoinPool.commonPool-worker-24/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384\cache
+[20:37:06] [ForkJoinPool.commonPool-worker-21/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384\cache
+[20:37:06] [ForkJoinPool.commonPool-worker-20/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384\cache
+[20:37:06] [pool-8-thread-49/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\80.158.79.233_25565\minecraft\overworld_384\cache
+[20:37:06] [ForkJoinPool.commonPool-worker-24/INFO]: [STDOUT]: Saved region successfully
+[20:37:06] [ForkJoinPool.commonPool-worker-20/INFO]: [STDOUT]: Saved region successfully
+[20:37:06] [ForkJoinPool.commonPool-worker-21/INFO]: [STDOUT]: Saved region successfully
+[20:37:06] [pool-8-thread-49/INFO]: [STDOUT]: Saved region successfully
+[20:37:06] [pool-8-thread-49/INFO]: [STDOUT]: World save took 47ms
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 1081871 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 799
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 49957
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 534597 nodes per second
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 1081871 movements considered
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: Open set size: 799
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: PathNode map size: 49957
+[20:37:06] [pool-8-thread-45/INFO]: [STDOUT]: 578623 nodes per second
+[20:37:08] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y-57, Z184 (Block{minecraft:powered_rail})
+[20:37:11] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y-57, Z200 (Block{minecraft:powered_rail})
+[20:37:13] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-184, Y137, Z72 (Block{minecraft:spruce_sapling})
+[20:37:14] [Netty Client IO #4/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-184, Y139, Z88 (Block{minecraft:spruce_sapling})
+[20:37:15] [pool-8-thread-15/INFO]: [STDOUT]: World save took 0ms
+[20:37:20] [pool-8-thread-25/INFO]: [STDOUT]: World save took 0ms
+[20:38:03] [Render thread/INFO]: Saving
+[20:38:03] [Render thread/INFO]: Saved in 34 milliseconds.
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Saved level data.
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Saved favicon.
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Saved capture metadata.
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Zipping <redacted>\saves\80.158.79.233_25565\. to <redacted>\saves\80.158.79.233_25565-1797856685238.zip
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Finished zipping <redacted>\saves\80.158.79.233_25565\. with size 5.6 MB to <redacted>\saves\80.158.79.233_25565-1797856685238.zip with size 4.3 MB
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Canceled caching flow
+[20:38:05] [Render thread/INFO]: [System] [CHAT] [WorldTools] Saved 625 chunks, 713 entities and 1 player in dimension overworld to saves directory 80.158.79.233_25565 (click to open)
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Cleared hot cache
+[20:38:05] [DefaultDispatcher-worker-1/INFO]: Finished caching

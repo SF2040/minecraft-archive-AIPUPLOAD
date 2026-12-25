@@ -1,0 +1,65 @@
+{
+  "algorithm": "sha256",
+  "content_file": "content/80.158.79.233_25565.zip",
+  "sha256": "9c14ca1ad82f0115a65e148e5e883c036734878b5768752b579b04c880bf6f64",
+  "size_bytes": 4308973,
+  "file_count": 11,
+  "content_digest": "3af9b0d9138e1b860043709b894d949985990f502a5da7bc78b5a7334e89072a",
+  "inventory": [
+    {
+      "path": "WorldTools/Capture Metadata.md",
+      "size": 363,
+      "sha256": "14f92d5d57f40eb76f62ef4f5e0611cd7a0066a02c657f33415738f9d00a0ca9"
+    },
+    {
+      "path": "entities/r.-1.-1.mca",
+      "size": 167936,
+      "sha256": "91e6363832a4ec0eaed47e907b9eddff80c25f4607972311618db66f8149dd5f"
+    },
+    {
+      "path": "entities/r.-1.0.mca",
+      "size": 180224,
+      "sha256": "2a2fa1e598d09f4d88d3489771798d523cec980c8775dec01e5adc959c5eb8ac"
+    },
+    {
+      "path": "entities/r.0.-1.mca",
+      "size": 77824,
+      "sha256": "b2268f67f19ec0feb78c4f6d6ecc8a85b460408aa236fd1ccff614adcfe56677"
+    },
+    {
+      "path": "entities/r.0.0.mca",
+      "size": 147456,
+      "sha256": "935f9eb071bbef829d4e117c0d5c59a6ebbe2eb47220f929046cbe96d33b3d22"
+    },
+    {
+      "path": "level.dat",
+      "size": 1271,
+      "sha256": "e567d9c2c87fc83974c286acef99f39996dbb65691eeb5aa31d039451a5bfb8a"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "size": 1286144,
+      "sha256": "ff052dae979a587ae225b7564545b1b57bd9048827d606a42e073eed0213ae59"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "size": 1642496,
+      "sha256": "5857f84de659841914bc460f0191500e4a16ff95d1fc9740e8dffe08bd719349"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "size": 962560,
+      "sha256": "372ba52fa1c9a2cfc284eed02ae6289ebe0dee0699d75a3ba1393788e762f038"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "size": 1183744,
+      "sha256": "23baa607542c2006b01bcc86a147d1969821c03499e1852dccea80e2b0e8d091"
+    },
+    {
+      "path": "session.lock",
+      "size": 3,
+      "sha256": "51643361c79ecaef25a8de802de24f570ba25d9c2df1d22d94fade11b4f466cc"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[19:59:39] [Netty Client IO #2/INFO]: [System] [CHAT] [Meteor] (List4)Possible build located near X-8, Y59, Z-136 (Block{minecraft:oak_wall_sign})",
+  "coordinates": {
+    "x": -8,
+    "y": 59,
+    "z": -136
+  },
+  "meteor_messages_during_visit": [
+    "[19:59:39] (List4)Possible build located near X-8, Y59, Z-136 (Block{minecraft:oak_wall_sign})",
+    "[19:59:59] (List1)Possible build located near X136, Y111, Z-152 (Block{minecraft:oak_sapling})",
+    "[20:00:00] (List1)Possible build located near X152, Y111, Z-152 (Block{minecraft:oak_sapling})",
+    "[20:00:04] (List1)Possible build located near X152, Y111, Z-168 (Block{minecraft:oak_sapling})",
+    "[20:00:06] (List1)Possible build located near X136, Y112, Z-184 (Block{minecraft:oak_sapling})",
+    "[20:00:06] (List1)Possible build located near X104, Y112, Z-216 (Block{minecraft:oak_sapling})",
+    "[20:00:09] (List1)Possible build located near X120, Y112, Z-216 (Block{minecraft:oak_sapling})",
+    "[20:00:13] (List1)Possible build located near X136, Y112, Z-216 (Block{minecraft:oak_sapling})",
+    "[20:00:15] (List1)Possible build located near X120, Y112, Z-232 (Block{minecraft:oak_sapling})"
+  ],
+  "country": "JP",
+  "minecraft_version_reported": "1.21.4"
+}
